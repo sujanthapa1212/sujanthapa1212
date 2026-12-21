@@ -1,9 +1,6 @@
 <div align="center">
  
-<h1>Sujan Thapa</h1>
- 
-<p><b>Full Stack Developer</b></p>
- 
+<!-- <h1>Sujan Thapa</h1>  -->
 <img src="https://res.cloudinary.com/dmg30zh6b/image/upload/v1767947750/20251120_170901_2_kcrklt.jpg" width="260" alt="Sujan Thapa">
  
 <p><sub>🎂 21 &nbsp;•&nbsp; 📍 Dharamshala, India &nbsp;•&nbsp; 💼 Intern at Internmo</sub></p>
